@@ -12,7 +12,7 @@ description: 自动采集的信息源，每日更新
 | 主题 | 说明 | 今日简报 |
 |------|------|----------|
 | 🗺️ [[input/hangzhou-events/2026-12-10\|杭州城市活动]] | 杭州本地展览、演出、户外、亲子活动 | [[input/hangzhou-events/2026-12-10\|📅 本周]] |
-| 🗺️ [[input/yangtze-events/2026-12-09\|长三角城市活动]] | 长三角城市展览、演出、户外、亲子活动 | [[input/yangtze-events/2026-12-09\|📅 本周]] |
+| 🗺️ [[input/yangtze-events/2026-12-12\|长三角城市活动]] | 长三角城市展览、演出、户外、亲子活动 | [[input/yangtze-events/2026-12-12\|📅 本周]] |
 | 🤖 [[input/ai/index\|AI 前沿]] | 大模型、算法、训练优化 | [[input/20260318/ai\|📅 今日]] |
 | 🎯 [[input/agent/index\|Agent 智能体]] | 智能体架构、工具调用、Multi-Agent | [[input/20260318/agent\|📅 今日]] |
 | 🚗 [[input/autonomous-driving/index\|自动驾驶]] | 端到端、VLA、BEV、Occupancy | [[input/20260318/autonomous-driving\|📅 今日]] |
@@ -21,11 +21,7 @@ description: 自动采集的信息源，每日更新
 
 ## 📅 今日简报
 
-- [[input/20261212/index|2026年12月12日 - 每日简报总览]] ⭐ 最新
-- [[input/20261211/index|2026年12月11日 - 每日简报总览]]
-- [[input/20261210/index|2026年12月10日 - 每日简报总览]]
-- [[input/20261209/index|2026年12月09日 - 每日简报总览]]
-- [[input/20261208/index|2026年12月08日 - 每日简报总览]]
+- [[input/20261208/index|2026年12月08日 - 每日简报总览]] ⭐ 最新
 - [[input/20261207/index|2026年12月07日 - 每日简报总览]]
 - [[input/20261206/index|2026年12月06日 - 每日简报总览]]
 - [[input/20261205/index|2026年12月05日 - 每日简报总览]]
