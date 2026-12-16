@@ -13,15 +13,17 @@ description: 自动采集的信息源，每日更新
 |------|------|----------|
 | 🗺️ [[input/hangzhou-events/2026-12-10\|杭州城市活动]] | 杭州本地展览、演出、户外、亲子活动 | [[input/hangzhou-events/2026-12-10\|📅 本周]] |
 | 🗺️ [[input/yangtze-events/2026-12-12\|长三角城市活动]] | 长三角城市展览、演出、户外、亲子活动 | [[input/yangtze-events/2026-12-12\|📅 本周]] |
-| 🤖 [[input/ai/index\|AI 前沿]] | 大模型、算法、训练优化 | [[input/20260318/ai\|📅 今日]] |
-| 🎯 [[input/agent/index\|Agent 智能体]] | 智能体架构、工具调用、Multi-Agent | [[input/20260318/agent\|📅 今日]] |
-| 🚗 [[input/autonomous-driving/index\|自动驾驶]] | 端到端、VLA、BEV、Occupancy | [[input/20260318/autonomous-driving\|📅 今日]] |
-| 👁️ [[input/multimodal/index\|多模态]] | Vision-Language、多模态学习 | [[input/20260318/multimodal\|📅 今日]] |
-| 🦾 [[input/embodied-intelligence/index\|具身智能]] | 机器人、VLA、操作学习 | [[input/20260318/embodied-intelligence\|📅 今日]] |
+| 🤖 [[input/ai/index\|AI 前沿]] | 大模型、算法、训练优化 | [[input/20261217/ai\|📅 今日]] |
+| 🎯 [[input/agent/index\|Agent 智能体]] | 智能体架构、工具调用、Multi-Agent | [[input/20261217/agent\|📅 今日]] |
+| 🚗 [[input/autonomous-driving/index\|自动驾驶]] | 端到端、VLA、BEV、Occupancy | [[input/20261217/autonomous-driving\|📅 今日]] |
+| 👁️ [[input/multimodal/index\|多模态]] | Vision-Language、多模态学习 | [[input/20261217/multimodal\|📅 今日]] |
+| 🦾 [[input/embodied-intelligence/index\|具身智能]] | 机器人、VLA、操作学习 | [[input/20261217/embodied-intelligence\|📅 今日]] |
 
 ## 📅 今日简报
 
-- [[input/20261215/index|2026年12月15日 - 每日简报总览]] ⭐ 最新
+- [[input/20261217/index|2026年12月17日 - 每日简报总览]] ⭐ 最新
+- [[input/20261216/index|2026年12月16日 - 每日简报总览]]
+- [[input/20261215/index|2026年12月15日 - 每日简报总览]]
 - [[input/20261214/index|2026年12月14日 - 每日简报总览]]
 - [[input/20261213/index|2026年12月13日 - 每日简报总览]]
 - [[input/20261208/index|2026年12月08日 - 每日简报总览]]
