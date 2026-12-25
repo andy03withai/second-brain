@@ -13,6 +13,81 @@ description: 按时间顺序浏览第二大脑的所有内容更新
 
 ## 2026年12月
 
+### 📅 12月25日 周五
+
+<div class="timeline-cards">
+
+<div class="card">
+<div class="card-icon">📰</div>
+<div class="card-content">
+<div class="card-title">每日简报 - 12月25日 周五</div>
+<div class="card-desc">AI、Agent、自动驾驶、多模态、具身智能 5个主题简报</div>
+<div class="card-link"><a href="input/20261225/index">查看简报 →</a></div>
+</div>
+</div>
+
+</div>
+
+### 📅 12月24日 周四
+
+<div class="timeline-cards">
+
+<div class="card">
+<div class="card-icon">📰</div>
+<div class="card-content">
+<div class="card-title">每日简报 - 12月24日 周四</div>
+<div class="card-desc">AI、Agent、自动驾驶、多模态、具身智能 5个主题简报</div>
+<div class="card-link"><a href="input/20261224/index">查看简报 →</a></div>
+</div>
+</div>
+
+</div>
+
+### 📅 12月23日 周三
+
+<div class="timeline-cards">
+
+<div class="card">
+<div class="card-icon">📰</div>
+<div class="card-content">
+<div class="card-title">每日简报 - 12月23日 周三</div>
+<div class="card-desc">AI、Agent、自动驾驶、多模态、具身智能 5个主题简报</div>
+<div class="card-link"><a href="input/20261223/index">查看简报 →</a></div>
+</div>
+</div>
+
+</div>
+
+### 📅 12月22日 周二
+
+<div class="timeline-cards">
+
+<div class="card">
+<div class="card-icon">📰</div>
+<div class="card-content">
+<div class="card-title">每日简报 - 12月22日 周二</div>
+<div class="card-desc">AI、Agent、自动驾驶、多模态、具身智能 5个主题简报</div>
+<div class="card-link"><a href="input/20261222/index">查看简报 →</a></div>
+</div>
+</div>
+
+</div>
+
+### 📅 12月21日 周一
+
+<div class="timeline-cards">
+
+<div class="card">
+<div class="card-icon">📰</div>
+<div class="card-content">
+<div class="card-title">每日简报 - 12月21日 周一</div>
+<div class="card-desc">AI、Agent、自动驾驶、多模态、具身智能 5个主题简报</div>
+<div class="card-link"><a href="input/20261221/index">查看简报 →</a></div>
+</div>
+</div>
+
+</div>
+
 ### 📅 12月20日 周日
 
 <div class="timeline-cards">
@@ -4320,4 +4395,4 @@ description: 按时间顺序浏览第二大脑的所有内容更新
 
 ---
 
-*时间线最后更新: 2026-12-20*
+*时间线最后更新: 2026-12-25*
